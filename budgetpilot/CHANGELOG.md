@@ -1,7 +1,7 @@
 # Changelog
 
-## [0.4.74] — 2026-11-30
+## [0.4.76] — 2026-12-01
 
-### Fixed
+### Internal
 
-- **Syncing no longer gets stuck after a long stretch away from the hub.** A device that had changed more than about a thousand rows since it last reached the Home Assistant add-on, such as a year of imported statements, was turned away on every attempt and could never catch up. The add-on now takes a backlog of that size in one go.
+- **A loans check no longer fails when the month changes.** One automated check on the loans page assumed the current month was November 2026 and began failing on 1 December; it now sets its own date. Nothing changes in how the app works.
