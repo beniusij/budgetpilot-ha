@@ -1,7 +1,7 @@
 # Changelog
 
-## [0.4.76] — 2026-12-01
+## [0.4.77] — 2026-12-01
 
 ### Internal
 
-- **A loans check no longer fails when the month changes.** One automated check on the loans page assumed the current month was November 2026 and began failing on 1 December; it now sets its own date. Nothing changes in how the app works.
+- **The last piece of the old PIN code is gone.** Pairing a device with the Home Assistant add-on hashed its codes through a helper left over from the PIN feature, under PIN names. It now sits with the rest of the pairing code under its own name. Nothing about pairing changes.
