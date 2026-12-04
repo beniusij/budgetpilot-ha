@@ -1,7 +1,7 @@
 # Changelog
 
-## [0.4.81] — 2026-12-04
+## [0.4.82] — 2026-12-04
 
 ### Internal
 
-- **Changes can be proven in the running app.** The project's assistant tooling can now start a disposable copy of Taupa with a made-up household, click through it in a real browser and keep screenshots as proof, without touching any real data. Nothing about the app changes.
+- **Pull requests now show their working, and leave draft when they are ready.** The instructions for the coding agent say that neither a commit nor a pull request description credits an AI, that a description carries proof the change works (screenshots where something visible changed), and that finished work is marked ready for review instead of being left as a draft.
