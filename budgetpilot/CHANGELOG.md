@@ -1,7 +1,7 @@
 # Changelog
 
-## [0.4.80] — 2026-12-04
+## [0.4.81] — 2026-12-04
 
 ### Internal
 
-- **Releases are cut automatically again after a change is merged.** A tool that shortens command output had changed how the merge command reads, so the release step no longer recognised it and skipped the release without saying so.
+- **Changes can be proven in the running app.** The project's assistant tooling can now start a disposable copy of Taupa with a made-up household, click through it in a real browser and keep screenshots as proof, without touching any real data. Nothing about the app changes.
