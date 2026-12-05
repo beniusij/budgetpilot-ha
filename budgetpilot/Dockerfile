@@ -5,7 +5,7 @@ FROM oven/bun:1 AS builder
 
 WORKDIR /build
 
-COPY package.json bun.lockb ./
+COPY package.json bun.lock ./
 COPY tsconfig.json ./
 COPY app/package.json ./app/
 COPY infra/package.json ./infra/
