@@ -1,7 +1,7 @@
 # Changelog
 
-## [0.4.85] — 2026-12-05
+## [0.4.86] — 2026-12-05
 
-### Fixed
+### Internal
 
-- **A joint account is no longer called "not shared".** The breakdown of how free to spend is worked out put that label on joint accounts in a household that pools its money. No figure changes.
+- **The code-mapping tool has been removed.** The project no longer builds or stores a generated map of its own code, which kept causing clashes between changes.
