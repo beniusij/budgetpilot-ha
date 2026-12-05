@@ -1,7 +1,7 @@
 # Changelog
 
-## [0.4.87] — 2026-12-05
+## [0.4.88] — 2026-12-05
 
-### Fixed
+### Changed
 
-- **New versions no longer go missing from the Home Assistant add-on store.** Some releases, 0.4.84 and 0.4.85 among them, never appeared there, so Home Assistant could not offer them.
+- **The part Taupa draws its screens with has moved to its newest major version.** Nothing should look or behave differently.
