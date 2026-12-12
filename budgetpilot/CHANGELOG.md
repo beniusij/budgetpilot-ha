@@ -1,7 +1,7 @@
 # Changelog
 
-## [0.4.89] — 2026-12-12
+## [0.4.90] — 2026-12-12
 
-### Changed
+### Internal
 
-- **Every notification now closes by itself after 10 seconds.** Success messages used to stay for 3 seconds, while errors and warnings stayed until you closed them and the Undo offers for rules stayed for a minute. Hover over a notification to keep it open.
+- **Notes that only repeated what the code already says have been removed from the app's screens.** About 2,400 lines of comments across 200 files were cut. What remains points to the documents that hold the reasoning. Nothing in the app looks or behaves differently.
