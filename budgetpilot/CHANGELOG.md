@@ -1,7 +1,7 @@
 # Changelog
 
-## [0.4.93] — 2026-12-14
+## [0.4.94] — 2026-12-14
 
-### Fixed
+### Internal
 
-- **Bills, Transactions and Reconcile now move to the new month by themselves.** A window left open past the end of a month could go on treating the old month as the current one. If you are part-way through something (a bill open, rows ticked, or a month being reconciled), the page stays on that month.
+- **A change to the app now has to come with screenshots of it working, or say why it cannot show any.** The coding assistant is stopped from merging one that does neither.
