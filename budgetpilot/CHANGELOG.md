@@ -1,11 +1,7 @@
 # Changelog
 
-## [0.4.92] — 2026-12-13
+## [0.4.93] — 2026-12-14
 
-### Changed
+### Fixed
 
-- **The example address shown when you connect a device to a hub, and in the messages about reaching one, is now a neutral placeholder.** It used to show a real home network address.
-
-### Internal
-
-- **Publishing the desktop build now takes the hub's address from the same setting the database pull uses, instead of a built-in home address.** The documentation and tests use a made-up address too.
+- **Bills, Transactions and Reconcile now move to the new month by themselves.** A window left open past the end of a month could go on treating the old month as the current one. If you are part-way through something (a bill open, rows ticked, or a month being reconciled), the page stays on that month.
