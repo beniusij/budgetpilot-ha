@@ -1,7 +1,7 @@
 # Changelog
 
-## [0.4.98] — 2026-12-15
+## [0.4.99] — 2026-12-17
 
-### Changed
+### Internal
 
-- **Settings calls the first member the primary user** rather than the household admin, as the setup wizard now does. That covers the finance model and shared income categories, and the message shown when anyone else tries to change them.
+- Agent instructions: mutation testing may be run scoped to changed files (only the full run is off limits), two outdated notes about installed libraries and a file path are corrected, and a few generic coding rules the assistant already follows are removed.
