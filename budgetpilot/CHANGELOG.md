@@ -1,7 +1,7 @@
 # Changelog
 
-## [0.4.106] — 2026-12-19
+## [0.4.107] — 2026-12-19
 
 ### Internal
 
-- **The day headings on the Transactions page are now formatted beside the other date formats** and have tests of their own. The headings read the same.
+- **The notes now explain why the Shared spending view shows unbudgeted income for a pooled or designated-payer household** instead of a share of the bills, and why it is never below zero.
