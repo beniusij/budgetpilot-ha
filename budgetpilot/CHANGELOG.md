@@ -1,7 +1,7 @@
 # Changelog
 
-## [0.4.109] — 2026-12-19
+## [0.4.110] — 2026-12-19
 
-### Added
+### Internal
 
-- **The privacy policy is now in the app.** It is linked from the foot of Settings, beside the terms of service, and says what Taupa keeps on your devices, the few things that leave them and what would change that.
+- **Updates to the parts Taupa is built on now come from one bot, not two.** Dependabot is switched off; Renovate, which was already proposing the same updates, now proposes them alone, one at a time rather than in a weekly batch, and only once a new version has been out for a week, so a tampered release has time to be caught before it reaches Taupa.
