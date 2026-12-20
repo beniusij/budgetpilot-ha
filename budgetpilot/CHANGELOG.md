@@ -1,7 +1,7 @@
 # Changelog
 
-## [0.4.114] — 2026-12-20
+## [0.4.115] — 2026-12-20
 
 ### Internal
 
-- **The tool that runs the app's automated tests has been updated to its newest major version;** the tests that pretend the browser's saved settings are broken now clean up after themselves again, so one test can no longer upset the next.
+- **The tools that build and test Taupa now run on Node.js 26.** The tests pass on Node.js 24 and 26. Taupa itself, on Home Assistant and on the Mac, does not run on Node and is unchanged.
