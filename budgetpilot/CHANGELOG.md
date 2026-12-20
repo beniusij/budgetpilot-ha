@@ -1,7 +1,8 @@
 # Changelog
 
-## [0.4.116] — 2026-12-20
+## [0.4.117] — 2026-12-20
 
 ### Internal
 
-- **The tool that checks the code's style has been updated to its newest major version.** It now insists that when fetching a share price fails at every source, the last source's own error is kept alongside the summary, so the full reason survives for anyone diagnosing it; what Taupa shows is unchanged. A React add-on to that tool, which no longer works with the new version and checked nothing here, has been removed.
+- **When the coding assistant reviews a change, it now hands the review to a separate review agent without the reasoning of the session that did the work,** so the review reads the change as it stands; if no review agent can be started, it asks for the conversation to be cleared first.
+- **Cutting a release now also raises the app's version in the record of the parts Taupa is built on,** and the release checks now notice when that record falls out of step, so installing the parts no longer rewrites it after every release. A release also refuses to start while any file it would change has edits not yet committed, so nothing unreviewed slips into it.
