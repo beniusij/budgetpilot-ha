@@ -1,7 +1,7 @@
 # Changelog
 
-## [0.4.115] — 2026-12-20
+## [0.4.116] — 2026-12-20
 
 ### Internal
 
-- **The tools that build and test Taupa now run on Node.js 26.** The tests pass on Node.js 24 and 26. Taupa itself, on Home Assistant and on the Mac, does not run on Node and is unchanged.
+- **The tool that checks the code's style has been updated to its newest major version.** It now insists that when fetching a share price fails at every source, the last source's own error is kept alongside the summary, so the full reason survives for anyone diagnosing it; what Taupa shows is unchanged. A React add-on to that tool, which no longer works with the new version and checked nothing here, has been removed.
