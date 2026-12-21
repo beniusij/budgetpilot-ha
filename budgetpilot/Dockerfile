@@ -20,7 +20,18 @@ COPY app/ ./app/
 # progress, such as sync, which the public app does not.
 RUN cd app && VITE_TAUPA_CHANNEL=alpha bun run build
 
-# ── Stage 2: Runtime ──────────────────────────────────────────────────────────
+# ── Stage 2: Production dependencies, from the lockfile ───────────────────────
+FROM oven/bun:1-alpine AS deps
+
+WORKDIR /deps
+
+COPY package.json bun.lock ./
+COPY app/package.json ./app/
+COPY infra/package.json ./infra/
+
+RUN bun install --production --frozen-lockfile --filter ./app || bun install --production --frozen-lockfile --filter ./app
+
+# ── Stage 3: Runtime ──────────────────────────────────────────────────────────
 FROM oven/bun:1-alpine
 
 WORKDIR /app
@@ -44,11 +55,9 @@ COPY --from=builder /build/app/src/budget ./src/budget
 # the erased `import type` surface (month-close.ts imports JOINT at runtime).
 COPY --from=builder /build/app/src/types ./src/types
 
-# Copy app package.json only — no workspace context so bun installs standalone
 COPY --from=builder /build/app/package.json ./package.json
 
-# Install production deps in isolation
-RUN bun install --production
+COPY --from=deps /deps/node_modules ./node_modules
 
 # Copy tsconfig files needed by bun
 COPY --from=builder /build/tsconfig.json /tsconfig.json
